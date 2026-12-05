@@ -1,0 +1,92 @@
+.text{
+    position: relative;
+    color: black;
+    border: 1px solid black;
+    padding: 5px;
+    margin: 5px;
+
+}
+.but{
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    padding: 5px;
+    margin: 5px;
+
+}
+.h2{
+    color: #ad5151;
+    
+}
+.static{
+    position: static;
+    color: #ff0000;
+}
+.relative{
+    position: relative;
+    color: #00ff00;
+    padding: 5px;
+    margin: 5px;
+    
+}
+
+.absolute{
+    position: absolute;
+    color: #0000ff;
+    top: 500px;
+}
+
+.fixed{
+    position: fixed;
+    color: #ff00ff;
+    top: 0;
+    right: 0;
+}
+.item{
+    width: 200px;
+    padding: 20px;
+    background-color: aqua;
+    text-align: center;
+    border-radius: 10px;
+    border:2px solid black;
+
+}
+.flex-column{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.flex-row{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+
+.flex-wrap{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.flex-center{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.flex-between{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.flex-around{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+
+
+

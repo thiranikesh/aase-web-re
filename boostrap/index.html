@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boostrap</title>
+    <link href="./bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <h2>Bootstrap</h2>
+    <button type="button" class="btn btn-primary">
+        Primary
+    </button>
+
+    <button type="button" class="btn btn-secondary">
+        Secondary
+    </button>
+
+    <section class="card" style="max-width: 320px">
+        <img src="..." class="card-img-top" alt="...">
+        <div class="card-body">
+            <h4 class="card-title">Card title</h4>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s 
+                content.feat branch 02 .</p>
+            <a href="#" class="btn-solid theme-primary">Go somewhere</a>
+        </div>
+    </section>
+    <ul class="nav">
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Active</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+    </ul>
+    <div class="d-flex flex-row mb-3">
+        <div class="p-2">Flex item 1</div>
+        <div class="p-2">Flex item 2</div>
+        <div class="p-2">Flex item 3</div>
+    </div>
+    <div class="d-flex flex-row-reverse">
+        <div class="p-2">Flex item 1</div>
+        <div class="p-2">Flex item 2</div>
+        <div class="p-2">Flex item 3</div>
+    </div>
+    <div id="carouselStacked" class="carousel slide">
+        <div class="d-flex justify-content-between align-items-center">
+            <h5 class="mb-0">Top controls</h5>
+            <div>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked" data-bs-slide="prev">
+                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselStacked" data-bs-slide="next">
+                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="carousel-inner rounded-5">
+            <div class="carousel-item active">
+                <img src="..." class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="..." class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="..." class="d-block w-100" alt="...">
+            </div>
+        </div>
+    </div>
+
+    <div class="btn-group" role="group" aria-label="Basic example">
+        <button type="button" class="btn-solid theme-primary">Left</button>
+        <button type="button" class="btn-solid theme-primary">Middle</button>
+        <button type="button" class="btn-solid theme-primary">Right</button>
+    </div>
+    <br><br>
+    <div class="dropdown">
+        <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Toggle menu
+        </button>
+
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Menu item 1</a></li>
+            <li><a class="dropdown-item" href="#">Menu item 2</a></li>
+            <li><a class="dropdown-item" href="#">Menu item 3</a></li>
+        </ul>
+    </div>
+    
+
+
+
+    <script src="./bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+    <script>
+  console.log("Bootstrap loaded:", typeof bootstrap);
+
+  if (typeof bootstrap !== "undefined") {
+    console.log("Bootstrap version:", bootstrap.Tooltip.VERSION);
+  }
+</script>
+
+</body>
+
+</html>
